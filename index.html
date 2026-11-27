@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexa Labs — IA que trabalha com a sua equipe</title>
+<meta name="description" content="A Nexa Labs (empresa fictícia) cria automações com inteligência artificial para pequenos e médios negócios.">
+<link rel="stylesheet" href="assets/css/inter.css">
+<link rel="stylesheet" href="assets/css/tailwind-utilities.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="assets/js/tailwind-runtime.js"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<style>
+html{scroll-behavior:smooth}
+.btn-glass{box-shadow:0 18px 35px rgba(31,41,55,.25),0 0 0 1px rgba(209,213,219,.3);color:#e5e7eb;position:relative;--border-gradient:linear-gradient(180deg,rgba(255,255,255,.8),rgba(0,0,0,.4),rgba(255,255,255,.8))}
+.btn-orange{background:radial-gradient(circle at 10% 0%,#fed7aa 0%,#fb923c 100%);box-shadow:0 15px 25px -10px rgba(248,113,22,.7),inset 0 4px 8px rgba(253,230,138,.9),inset 0 -4px 8px rgba(249,115,22,.9)}
+.hair{position:relative;--border-gradient:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,0))}
+.hair-d{position:relative;--border-gradient:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,0))}
+.shadow-soft{box-shadow:0 0 0 1px rgba(0,0,0,.06),0 1px 1px -.5px rgba(0,0,0,.06),0 3px 3px -1.5px rgba(0,0,0,.06),0 6px 6px -3px rgba(0,0,0,.06),0 12px 12px -6px rgba(0,0,0,.06),0 24px 24px -12px rgba(0,0,0,.06)}
+.carousel-track{animation-duration:12s}
+@media (prefers-reduced-motion:reduce){.carousel-track,.animate-ping{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="flex min-h-screen selection:bg-slate-900 selection:text-white xl:p-8 text-slate-800 relative items-start">
+<div id="progress" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<main class="glass-panel overflow-hidden flex flex-col xl:max-w-[1300px] z-10 xl:border-white/50 border-none xl:border xl:rounded-[2.5rem] p-6 md:p-10 xl:p-12 xl:shadow-2xl min-h-screen w-full relative">
+
+<div class="blob a" aria-hidden="true"></div><div class="blob b" aria-hidden="true"></div>
+<div class="absolute inset-0 flex justify-between pointer-events-none z-0 px-6 md:px-10 xl:px-12 w-full h-full" aria-hidden="true">
+<div class="h-full w-[1px] bg-zinc-950/5"></div><div class="h-full w-[1px] bg-zinc-950/5 hidden md:block"></div><div class="h-full w-[1px] bg-zinc-950/5 hidden lg:block"></div><div class="h-full w-[1px] bg-zinc-950/5 hidden xl:block"></div><div class="h-full w-[1px] bg-zinc-950/5"></div>
+</div>
+
+<!-- header -->
+<header class="reveal flex mb-16 z-10 relative gap-6 items-center justify-between">
+<a href="#inicio" class="flex items-center gap-2 text-zinc-900" aria-label="Nexa Labs">
+<div class="flex text-white bg-gradient-to-b from-black/60 to-black/20 w-8 h-8 rounded-full items-center justify-center hair-d" style="--border-radius-before:9999px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19V5l14 14V5"/></svg>
+</div>
+<span class="text-lg font-medium tracking-tight">NEXA<span class="text-zinc-400">LABS</span></span>
+</a>
+<nav class="hidden md:flex uppercase text-xs font-medium text-zinc-500 tracking-widest bg-white/50 border-white/60 border rounded-full py-2 px-6 shadow-soft backdrop-blur-sm gap-x-8 items-center" aria-label="Principal">
+<a class="hover:text-zinc-900 transition-colors duration-300" href="#solucoes">Soluções</a>
+<a class="hover:text-zinc-900 transition-colors duration-300" href="#fundador">Fundador</a>
+<a class="hover:text-zinc-900 transition-colors duration-300" href="#numeros">Números</a>
+<a class="hover:text-zinc-900 transition-colors duration-300" href="#contato">Contato</a>
+</nav>
+<a href="#contato" class="btn-glass flex items-center gap-2 group hover:bg-zinc-50 text-xs font-medium tracking-wide bg-gradient-to-b from-black/10 via-black/20 to-black/10 rounded-lg py-2.5 px-5" style="--border-radius-before:8px">
+<span class="text-[11px] uppercase font-medium text-black/60 tracking-tight">Falar com a gente</span>
+<svg class="group-hover:translate-x-1 transition-transform" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+</header>
+
+<!-- hero -->
+<section id="inicio" class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 relative z-10 pb-8 lg:pb-0">
+<div class="lg:col-span-7 flex flex-col pt-4 justify-center">
+<div class="reveal inline-flex bg-white/60 w-max rounded-full mb-8 py-1.5 px-5 shadow-sm backdrop-blur-sm items-center hair-d" style="--border-radius-before:9999px">
+<span class="text-xs font-medium text-zinc-600 tracking-wide"><span class="text-zinc-900">Novo</span> · Assistentes de IA para PMEs</span>
+</div>
+<h1 class="reveal leading-[1] lg:text-[4.5rem] text-5xl font-medium text-zinc-900 tracking-tighter mb-8" style="--d:.1s">IA que trabalha<br><span id="rot" class="grad-anim font-light">com a sua equipe</span></h1>
+<p style="--d:.2s" class="reveal text-sm text-zinc-500 font-medium max-w-md mb-10 leading-relaxed tracking-wide border-l-2 border-zinc-200 pl-6">Criamos automações com inteligência artificial que tiram o trabalho repetitivo do caminho, para a sua equipe focar no que realmente importa.</p>
+<div style="--d:.3s" class="reveal flex flex-col sm:flex-row gap-3 lg:mb-24 mb-16">
+<a href="#contato" data-magnetic class="btn-orange shine pulse hover:bg-black transition-all flex group hover:shadow-2xl hover:-translate-y-0.5 text-sm font-medium text-zinc-900 rounded-full py-3 px-6 gap-x-3 items-center justify-between">
+<span class="tracking-tight">Agendar uma conversa</span>
+<span class="flex items-center justify-center rounded-full bg-black/10 px-3 py-1"><svg class="group-hover:translate-x-1 transition-transform" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+</a>
+<a href="#solucoes" class="btn-glass hover:bg-zinc-50 transition-all flex text-sm font-medium bg-gradient-to-b from-black/10 via-black/20 to-black/10 rounded-full py-3 px-6 gap-x-2 items-center" style="--border-radius-before:9999px">
+<span class="text-black/60 tracking-tight">Ver soluções</span>
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e5e7eb" stroke-width="1.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+</div>
+<div style="--d:.4s" class="reveal flex flex-wrap gap-2 md:gap-6 mt-auto items-center">
+<div class="flex items-center"><div class="px-1 text-center"><p class="text-[10px] font-semibold text-zinc-400 uppercase tracking-widest mb-1">Fundada em</p><p class="text-sm text-zinc-900 font-medium">2021</p></div><div class="curve-separator opacity-60 ml-4 md:ml-8"></div></div>
+<div class="flex items-center"><div class="px-1 text-center"><p class="text-[10px] font-semibold text-zinc-400 uppercase tracking-widest mb-1">Clientes</p><p class="text-sm text-zinc-900 font-medium">120+ empresas</p></div><div class="curve-separator md:ml-8 opacity-60 ml-4"></div></div>
+<div class="flex items-center"><div class="px-1 text-center"><p class="text-[10px] font-semibold text-zinc-400 uppercase tracking-widest mb-1">Sede</p><p class="text-sm text-zinc-900 font-medium">São Paulo</p></div></div>
+</div>
+</div>
+
+<div class="reveal lg:col-span-5 min-h-[420px] lg:min-h-0 relative group" style="--d:.2s">
+<div class="tilt absolute inset-0 rounded-[2rem] overflow-hidden shadow-2xl shadow-zinc-900/30 border border-white/20"><div class="glare z-20"></div>
+<img alt="Horizonte futurista ao amanhecer" src="assets/img/hero.webp" class="transition-transform duration-[2s] ease-in-out group-hover:scale-110 saturate-[0.8] w-full h-full object-cover absolute inset-0">
+<div class="absolute inset-0 bg-gradient-to-t from-zinc-900/90 via-zinc-900/20 to-zinc-900/10"></div>
+<div class="flex flex-col p-8 absolute inset-0 justify-between">
+<div class="flex items-start justify-between">
+<div class="flex gap-2 bg-gradient-to-b from-white/10 to-white/0 rounded-full py-1.5 px-3 items-center hair" style="--border-radius-before:9999px">
+<span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span></span>
+<span class="text-[10px] uppercase font-semibold text-white tracking-wide">Sistemas no ar</span>
+</div>
+</div>
+<div class="float in bg-gradient-to-b from-white/10 to-white/0 w-full max-w-[260px] self-end rounded-xl p-4 backdrop-blur hair" style="--border-radius-before:12px">
+<div class="flex items-center justify-between mb-3"><span class="text-xs text-white font-medium">Tarefas automatizadas</span><span class="text-[10px] text-emerald-400 font-mono">+18%</span></div>
+<div class="bars in h-12 w-full mb-2 flex items-end gap-1" aria-hidden="true">
+<div class="w-1/5 bg-white/20 rounded-t-sm h-[40%]"></div><div class="w-1/5 bg-white/20 rounded-t-sm h-[60%]"></div><div class="w-1/5 bg-white/20 rounded-t-sm h-[50%]"></div><div class="w-1/5 bg-white/30 rounded-t-sm h-[80%]"></div><div class="w-1/5 bg-emerald-500 rounded-t-sm h-[95%] shadow-[0_0_10px_rgba(16,185,129,0.5)]"></div>
+</div>
+<span class="text-[9px] text-white/60 uppercase block">Este mês</span><span class="text-sm text-white font-mono font-medium" data-to="48230" data-suffix="">48230</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div class="reveal marquee z-10 relative my-16 lg:my-24"><div class="marquee-track"><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Atendimento no WhatsApp</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Automação de planilhas</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Painéis de dados</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Emissão de notas</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Triagem de e-mails</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Agendamentos</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Cobranças</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Relatórios semanais</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Atendimento no WhatsApp</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Automação de planilhas</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Painéis de dados</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Emissão de notas</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Triagem de e-mails</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Agendamentos</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Cobranças</span><span class="flex items-center gap-2 bg-white/70 border border-white/60 rounded-full py-2 px-5 text-xs font-medium text-zinc-600 tracking-wide shadow-sm whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Relatórios semanais</span></div></div>
+
+<!-- soluções -->
+<section id="solucoes" class="flex flex-col gap-10 z-10 w-full relative scroll-mt-8">
+<div class="reveal max-w-2xl px-1">
+<h2 class="md:text-5xl text-3xl font-medium text-zinc-900 tracking-tighter mb-4">Soluções que <span class="bg-clip-text text-transparent bg-gradient-to-b from-neutral-400 to-neutral-600">cabem na rotina</span></h2>
+<p class="leading-relaxed text-base font-normal text-zinc-500">Três frentes para começar pequeno, medir o resultado e crescer sem trocar de ferramenta.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 overflow-hidden bg-zinc-200 rounded-[2rem] shadow-soft gap-px">
+<article style="--d:0s" class="reveal spot group hover:bg-zinc-50 transition-colors flex flex-col min-h-[300px] bg-white p-8 justify-between">
+<div>
+<div class="ico mb-3 text-zinc-400 w-max"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></div>
+<h3 class="text-lg font-semibold text-zinc-900 mb-2 tracking-tight">Atendimento inteligente</h3>
+<p class="text-sm text-zinc-500 leading-relaxed">Assistentes que respondem clientes no WhatsApp e no site, 24 horas por dia, e passam para uma pessoa quando for preciso.</p>
+</div>
+<div class="mt-8 flex gap-2 text-[10px] uppercase font-bold tracking-wider"><span class="bg-zinc-900 text-white rounded-full px-4 py-2 shadow-lg group-hover:scale-105 transition-transform">Resposta em segundos</span></div>
+</article>
+<article style="--d:.12s" class="reveal spot group hover:bg-zinc-50 transition-colors flex flex-col min-h-[300px] bg-white p-8 justify-between">
+<div>
+<div class="ico mb-3 text-zinc-400 w-max"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/><circle cx="18" cy="16" r="3"/></svg></div>
+<h3 class="text-lg font-semibold text-zinc-900 mb-2 tracking-tight">Automação de processos</h3>
+<p class="text-sm text-zinc-500 leading-relaxed">Planilhas, notas e cadastros que se preenchem sozinhos. Menos digitação, menos erro e relatórios prontos toda semana.</p>
+</div>
+<div class="mt-8"><div class="h-1.5 w-full bg-zinc-100 rounded-full overflow-hidden"><div class="h-full w-3/4 bg-indigo-500 rounded-full bars in" style="transform-origin:left"></div></div><p class="text-[10px] text-zinc-400 font-medium mt-2 uppercase tracking-widest">até 12 h a menos por semana</p></div>
+</article>
+<article style="--d:.24s" class="reveal spot group hover:bg-zinc-50 transition-colors flex flex-col min-h-[300px] bg-white p-8 justify-between">
+<div>
+<div class="ico mb-3 text-zinc-400 w-max"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+<h3 class="text-lg font-semibold text-zinc-900 mb-2 tracking-tight">Análise de dados</h3>
+<p class="text-sm text-zinc-500 leading-relaxed">Painéis claros que mostram o que vende, o que trava e onde investir, sem precisar de um time de dados.</p>
+</div>
+<div class="mt-8 w-full bg-zinc-50 border border-zinc-200 rounded-xl p-3 flex items-center gap-3 shadow-sm"><div class="h-2 w-20 bg-zinc-200 rounded-full"></div><div class="h-2 w-10 bg-emerald-300 rounded-full"></div><span class="ml-auto text-xs font-bold text-zinc-900">+24%</span></div>
+</article>
+</div>
+</section>
+
+<div class="w-full h-px bg-gradient-to-r from-transparent via-zinc-200 to-transparent my-16 lg:my-24 opacity-60"></div>
+
+<!-- fundador -->
+<section id="fundador" class="z-10 relative scroll-mt-8">
+<div class="reveal grid grid-cols-1 lg:grid-cols-12 rounded-[2rem] overflow-hidden bg-zinc-900 shadow-2xl shadow-zinc-900/20 border border-white/20">
+<div class="lg:col-span-5 relative min-h-[420px] bg-zinc-300 overflow-hidden">
+<img src="assets/img/fundador.jpg" alt="Retrato de Daniel Moreira, fundador da Nexa Labs, de terno preto e óculos" class="parallax absolute inset-0 w-full h-full object-cover object-top" loading="lazy">
+<div class="absolute inset-0 bg-gradient-to-t from-zinc-900/70 via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:via-transparent lg:to-zinc-900/60"></div>
+</div>
+<div class="lg:col-span-7 p-8 md:p-12 flex flex-col justify-between gap-10">
+<div>
+<div class="inline-flex bg-gradient-to-b from-white/10 to-white/0 rounded-full py-1.5 px-4 hair mb-8" style="--border-radius-before:9999px"><span class="text-[10px] uppercase font-semibold text-white tracking-widest">Quem fundou</span></div>
+<blockquote><p class="md:text-3xl text-2xl leading-tight font-normal text-white tracking-tight">“Tecnologia boa é a que some do caminho. Queremos que toda empresa, de qualquer tamanho, tenha uma equipe extra que nunca cansa.”</p></blockquote>
+</div>
+<div class="flex items-center justify-between gap-6 border-t border-white/10 pt-6">
+<div><p class="text-white text-sm font-semibold tracking-wide">Daniel Moreira</p><p class="text-white/50 text-[10px] uppercase tracking-wider mt-1">Fundador e CEO</p></div>
+<p class="text-white/60 text-xs font-light leading-relaxed max-w-[220px] hidden sm:block">Começou a Nexa Labs em 2021, depois de automatizar a operação da empresa da própria família.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="w-full h-px bg-gradient-to-r from-transparent via-zinc-200 to-transparent my-16 lg:my-24 opacity-60"></div>
+
+<!-- números -->
+<section id="numeros" class="z-10 relative scroll-mt-8">
+<div class="reveal grid grid-cols-2 lg:grid-cols-4 gap-px bg-zinc-200 rounded-[2rem] overflow-hidden shadow-soft">
+<div class="spot bg-white p-8 hover:bg-zinc-50 transition-colors"><p class="text-[10px] font-semibold text-zinc-400 uppercase tracking-widest mb-3">Empresas atendidas</p><p class="md:text-5xl text-3xl font-medium tracking-tighter text-zinc-900 font-mono" data-to="120" data-suffix="+">120+</p></div>
+<div class="spot bg-white p-8 hover:bg-zinc-50 transition-colors"><p class="text-[10px] font-semibold text-zinc-400 uppercase tracking-widest mb-3">Tarefas por mês</p><p class="md:text-5xl text-3xl font-medium tracking-tighter text-zinc-900 font-mono" data-to="48" data-suffix=" mil">48 mil</p></div>
+<div class="spot bg-white p-8 hover:bg-zinc-50 transition-colors"><p class="text-[10px] font-semibold text-zinc-400 uppercase tracking-widest mb-3">Satisfação</p><p class="md:text-5xl text-3xl font-medium tracking-tighter text-zinc-900 font-mono" data-to="4.9" data-dec="1" data-suffix="/5">4,9/5</p></div>
+<div class="spot bg-white p-8 hover:bg-zinc-50 transition-colors"><p class="text-[10px] font-semibold text-zinc-400 uppercase tracking-widest mb-3">Suporte</p><p class="md:text-5xl text-3xl font-medium tracking-tighter text-zinc-900 font-mono">24/7</p></div>
+</div>
+</section>
+
+<!-- CTA -->
+<section id="contato" class="z-10 relative mt-16 lg:mt-24 scroll-mt-8">
+<div class="reveal relative rounded-[2rem] overflow-hidden p-8 md:p-16 shadow-2xl shadow-zinc-900/20 border border-white/20">
+<img src="assets/img/cta.webp" alt="" class="kenburns absolute inset-0 w-full h-full object-cover" loading="lazy">
+<div class="absolute inset-0 bg-zinc-900/60"></div>
+<div class="relative">
+<h2 class="md:text-4xl lg:text-5xl leading-tight text-3xl font-normal text-white tracking-tight mb-8 max-w-3xl">Vamos descobrir o que a sua equipe pode deixar para a IA?</h2>
+<a href="mailto:ola@nexalabs.example" data-magnetic class="btn-orange shine pulse hover:bg-black transition-all inline-flex group hover:-translate-y-0.5 text-sm font-medium text-zinc-900 rounded-full py-3 px-6 gap-x-3 items-center">
+<span class="tracking-tight">ola@nexalabs.example</span>
+<span class="flex items-center justify-center rounded-full bg-black/10 px-3 py-1"><svg class="group-hover:translate-x-1 transition-transform" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="1.5" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+</a>
+</div>
+</div>
+</section>
+
+<!-- footer -->
+<footer class="reveal z-10 relative mt-16 lg:mt-24">
+<h2 class="grad-anim leading-none md:text-7xl lg:text-9xl text-6xl font-semibold tracking-tighter">NexaLabs</h2>
+<div class="flex flex-col sm:flex-row justify-between gap-4 mt-10 pt-6 border-t border-zinc-200 text-xs text-zinc-500">
+<p>© 2026 Nexa Labs. Empresa fictícia criada para fins de demonstração.</p>
+<p class="uppercase tracking-widest">São Paulo · Brasil</p>
+</div>
+</footer>
+
+</main>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
